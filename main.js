@@ -1,0 +1,183 @@
+const projects = [
+  {
+    id: 'financial-dashboard',
+    title: 'Financial Analysis & Reporting Dashboard',
+    type: 'Professional project', year: '2025–2026',
+    cover: 'data', coverLabel: 'FINANCIAL INTELLIGENCE',
+    groups: ['professional', 'ai-data'],
+    summary: 'Made complex expenditure data easier to understand through interactive reporting and clear budget comparisons.',
+    tags: ['Power BI', 'Excel', 'Data visualization'],
+    description: 'A practical reporting solution developed during my Ontario Public Service co-op to help stakeholders review actual versus forecast spending across operational areas.',
+    challenge: 'Operational costs were spread across reporting sources, making budget differences harder to review at a glance.',
+    contribution: 'Created interactive Power BI dashboards and Excel-based tracking structures, organized source data, and used variance calculations and conditional indicators to surface areas requiring attention.',
+    outcome: 'Made cost differences and trends easier to spot, improving budget-monitoring visibility and supporting more informed management discussions.',
+    note: 'Professional project. Data and visual representation are illustrative; no government information is reproduced.'
+  },
+  {
+    id: 'change-calendar',
+    title: 'Automated Change & Incident Calendar',
+    type: 'Professional project', year: '2025–2026',
+    cover: 'calendar', coverLabel: 'WORKFLOW AUTOMATION',
+    groups: ['professional', 'ai-data'],
+    summary: 'Connected operational tracking tools into one calendar, reducing manual updates and improving visibility into upcoming changes.',
+    tags: ['Power Automate', 'SharePoint', 'Power BI'],
+    description: 'A centralized calendar and reporting workflow created during my government IT co-op to make change requests and incident scheduling easier for technical teams.',
+    challenge: 'Change and incident details required repetitive manual tracking across systems and teams.',
+    contribution: 'Developed an automated solution using Power Automate, Excel, SharePoint, and Power BI to organize scheduling information and operational updates.',
+    outcome: 'Reduced repetitive tracking and gave stakeholders a clearer view of scheduled activities and incidents.',
+    note: 'Professional project. This site does not contain internal systems, records, screenshots, or operational schedules.'
+  },
+  {
+    id: 'emergency-ai',
+    title: 'AI-Powered 911 & Intelligent Building Simulator',
+    type: 'Academic · In development', year: '2026–2027',
+    cover: 'ai', coverLabel: 'CAPSTONE / CONVERSATIONAL AI',
+    groups: ['ai-data', 'engineering'],
+    summary: 'Designing a connected emergency-training prototype where an AI caller and simulated building share one evolving incident.',
+    tags: ['Conversational AI', 'System design', 'Requirements'],
+    description: 'My engineering capstone explores how an AI-driven 911 training conversation can connect with smart-building simulation data and different emergency-response interfaces.',
+    challenge: 'Callers, responders, instructors, and building sensors each know different parts of a developing emergency; a useful simulation must preserve those differences.',
+    contribution: 'Contributed to stakeholder-needs analysis, organized eight major requirements groups, developed a requirements traceability matrix, and worked on the conversational-AI and structured incident-information design.',
+    outcome: 'Established a clearer foundation for an integrated training prototype, including role-specific information boundaries, requirements priorities, and future validation activities.',
+    note: 'Collaborative academic capstone, including work with Aagman Batra. Prototype is in development and is not an operational emergency-response system.'
+  },
+  {
+    id: 'findit',
+    title: 'FindIT — Campus Lost & Found App',
+    type: 'Academic · Team project', year: '2025',
+    cover: 'product', coverLabel: 'MOBILE PRODUCT / UX',
+    groups: ['engineering'],
+    summary: 'A user-focused mobile prototype to help students report, search for, and track lost and found items.',
+    tags: ['Mobile app', 'UI/UX', 'Testing'],
+    description: 'FindIT brings the campus lost-and-found process into an organized mobile experience, with item reporting, searchable listings, and status updates.',
+    challenge: 'Reporting and recovering misplaced items can be fragmented and time-consuming in a campus environment.',
+    contribution: 'Worked with a student development team on application workflows, testing, and usability; helped deliver a functional prototype in a four-week development period.',
+    outcome: 'Produced a prototype that makes the process of reporting and locating items more structured and easier to navigate.',
+    note: 'Collaborative student project with Aagman Batra and other team members. The site describes a prototype, not a production campus service.'
+  },
+  {
+    id: 'snort',
+    title: 'Network Intrusion Detection with Snort',
+    type: 'Academic · Security lab', year: '2025',
+    cover: 'security', coverLabel: 'SECURITY / THREAT MONITORING',
+    groups: ['engineering'],
+    summary: 'Configured network intrusion detection and tested custom rules to make suspicious activity easier to identify.',
+    tags: ['Snort', 'Kali Linux', 'Grafana'],
+    description: 'A practical intrusion-detection project using Snort on Ubuntu to monitor network traffic, write detection rules, and visualize security events.',
+    challenge: 'Suspicious network activity is difficult to respond to when alerts and traffic behavior are not clearly surfaced.',
+    contribution: 'Configured Snort, created custom rules including FTP login monitoring, inspected network packets, tested scenarios with Kali Linux, and worked with Snorby/Grafana for alert visibility.',
+    outcome: 'Demonstrated how rule-based detection and monitoring dashboards can improve the visibility and investigation of potential network threats.',
+    note: 'Academic cybersecurity project; demonstrations were conducted in a controlled environment.'
+  },
+  {
+    id: 'iot-security',
+    title: 'IoT Home Security System',
+    type: 'Academic · Engineering', year: '2025',
+    cover: 'iot', coverLabel: 'SENSORS / EMBEDDED SYSTEMS',
+    groups: ['engineering'],
+    summary: 'Combined a Raspberry Pi with sensors and alerts to explore real-time home monitoring and connected-system design.',
+    tags: ['Raspberry Pi', 'IoT', 'Sensors'],
+    description: 'A sensor-based home security prototype that monitors environmental changes and motion, turning raw sensor activity into alerts and useful information.',
+    challenge: 'Home monitoring requires sensor events to be captured and communicated reliably in a simple, understandable way.',
+    contribution: 'Developed a Raspberry Pi-based monitoring approach, integrated multiple sensors and real-time alerts, and documented system behavior with use-case, sequence, and deployment diagrams.',
+    outcome: 'Demonstrated the flow from connected sensors to monitoring and alerts, while strengthening hands-on system-design experience.',
+    note: 'Academic engineering prototype.'
+  },
+  {
+    id: 'campus-network',
+    title: 'University Campus Network Design',
+    type: 'Academic · Network modeling', year: 'Course project',
+    cover: 'network', coverLabel: 'NETWORK ARCHITECTURE',
+    groups: ['engineering'],
+    summary: 'Designed and simulated a campus network topology using Cisco Packet Tracer and foundational networking principles.',
+    tags: ['Cisco Packet Tracer', 'IP networking', 'Simulation'],
+    description: 'A campus network design and simulation exercise focused on how devices, networks, and campus areas connect in a coherent infrastructure model.',
+    challenge: 'A multi-building or multi-area network needs a clear topology, addressing plan, and connectivity logic.',
+    contribution: 'Designed the topology in Cisco Packet Tracer and applied IP addressing, routing and switching fundamentals, and connectivity testing in hands-on network-modeling labs.',
+    outcome: 'Strengthened practical knowledge of campus-network architecture, communication paths, and basic network troubleshooting.',
+    note: 'Academic networking and simulation project.'
+  },
+  {
+    id: 'genai-risk',
+    title: 'Generative AI Risk & Responsible Adoption',
+    type: 'Academic · Research', year: '2024',
+    cover: 'research', coverLabel: 'AI SECURITY / GOVERNANCE',
+    groups: ['ai-data', 'engineering'],
+    summary: 'Examined the security, privacy, bias, and reliability risks of generative AI and identified practical mitigation approaches.',
+    tags: ['AI security', 'Risk assessment', 'Governance'],
+    description: 'A research-focused project evaluating risks that arise when organizations adopt generative AI systems.',
+    challenge: 'Generative AI can introduce vulnerabilities and trust concerns, including prompt injection, data exposure, bias, and misinformation.',
+    contribution: 'Researched AI threat scenarios, reviewed governance and security approaches such as NIST AI risk guidance and OWASP resources, and examined practical mitigation options.',
+    outcome: 'Developed a structured understanding of responsible AI controls, privacy considerations, and the need for careful human oversight.',
+    note: 'Academic research work; not a formal external security audit.'
+  }
+];
+
+const art = {
+  data: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="48" y="30" width="326" height="188" rx="11" fill="#F5F8F7" stroke="#D9E5E3"/><rect x="48" y="30" width="326" height="31" rx="11" fill="#E4ECEB"/><rect x="48" y="50" width="326" height="11" fill="#E4ECEB"/><circle cx="64" cy="46" r="4" fill="#F47F70"/><circle cx="78" cy="46" r="4" fill="#EFB35E"/><circle cx="92" cy="46" r="4" fill="#47B6A1"/><rect x="65" y="78" width="76" height="48" rx="5" fill="#E3EBF6"/><path d="M75 108L91 94L105 101L129 84" stroke="#617FE6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="91" fill="#657C94" font-family="Arial" font-size="7">FORECAST</text><rect x="152" y="78" width="84" height="48" rx="5" fill="#E7F4EE"/><path d="M163 109L175 99L189 105L203 91L223 85" stroke="#3DB79D" stroke-width="3" stroke-linecap="round"/><text x="162" y="91" fill="#5D837A" font-family="Arial" font-size="7">ACTUALS</text><rect x="247" y="78" width="110" height="48" rx="5" fill="#FFF0EA"/><text x="263" y="94" fill="#A9786C" font-family="Arial" font-size="8">COST VARIANCE</text><text x="261" y="115" fill="#D36F56" font-family="Arial" font-size="15" font-weight="bold">↗</text><path d="M70 183L70 143M70 183H345" stroke="#C3D5D6"/><rect x="90" y="160" width="24" height="23" rx="3" fill="#A3BDF8"/><rect x="121" y="149" width="24" height="34" rx="3" fill="#5575D9"/><rect x="166" y="142" width="24" height="41" rx="3" fill="#A3BDF8"/><rect x="197" y="158" width="24" height="25" rx="3" fill="#5575D9"/><rect x="242" y="151" width="24" height="32" rx="3" fill="#A3BDF8"/><rect x="273" y="133" width="24" height="50" rx="3" fill="#5575D9"/><path d="M90 153L151 140L201 144L251 119L303 128L340 107" stroke="#F27F68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="251" cy="119" r="4" fill="#F27F68"/><rect x="301" y="147" width="56" height="46" rx="5" fill="#E9EEEF" fill-opacity=".65"/></svg>`,
+  calendar: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="75" y="30" width="269" height="180" rx="11" fill="#F7F9F6"/><rect x="75" y="30" width="269" height="41" rx="11" fill="#DDF1EA"/><rect x="75" y="60" width="269" height="11" fill="#DDF1EA"/><text x="97" y="57" fill="#32665A" font-size="12" font-family="Arial" font-weight="bold">Change + Incident Calendar</text><path d="M95 88H325" stroke="#DCE4E0"/><g fill="#96AAA3" font-size="9" font-family="Arial"><text x="102" y="83">M</text><text x="140" y="83">T</text><text x="178" y="83">W</text><text x="216" y="83">T</text><text x="254" y="83">F</text><text x="292" y="83">S</text></g><g stroke="#E3E8E5"><path d="M95 114H325M95 140H325M95 166H325M95 192H325"/><path d="M131 89V192M169 89V192M207 89V192M245 89V192M283 89V192"/></g><rect x="98" y="97" width="30" height="14" rx="3" fill="#9AD5C2"/><rect x="171" y="122" width="33" height="14" rx="3" fill="#F3B68B"/><rect x="247" y="148" width="34" height="15" rx="3" fill="#9AD5C2"/><rect x="286" y="174" width="34" height="15" rx="3" fill="#F3B68B"/><rect x="135" y="174" width="32" height="15" rx="3" fill="#D0DAF9"/><circle cx="353" cy="110" r="16" fill="#F5C49F"/><path d="M347 110L351 114L360 105" stroke="#784C3B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M349 125L333 149" stroke="#F5C49F" stroke-width="2" stroke-dasharray="3 3"/></svg>`,
+  ai: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><circle cx="211" cy="120" r="74" stroke="#7A82BB" stroke-opacity=".6" stroke-dasharray="3 5"/><circle cx="211" cy="120" r="50" fill="#414A7C" stroke="#8491D4"/><path d="M191 118C191 99 230 99 230 118C230 134 219 142 211 145C203 142 191 134 191 118Z" fill="#F5F0FA"/><path d="M199 118H223M204 127H217" stroke="#7379B7" stroke-width="3" stroke-linecap="round"/><g fill="#F4F0FA" stroke="#B8C6EE" stroke-width="1.5"><rect x="55" y="68" width="92" height="48" rx="7"/><rect x="276" y="65" width="92" height="48" rx="7"/><rect x="149" y="178" width="126" height="35" rx="7"/></g><g font-family="Arial" font-weight="bold" font-size="10" fill="#444A7F"><text x="73" y="86">AI CALLER</text><text x="70" y="101" font-size="8" font-weight="normal">scenario context</text><text x="293" y="83">BUILDING</text><text x="289" y="98" font-size="8" font-weight="normal">sensor evidence</text><text x="165" y="193">INCIDENT STATE</text><text x="178" y="205" font-size="8" font-weight="normal">structured handoff</text></g><path d="M148 94L161 100M260 102L274 91M210 169V179" stroke="#DCB9F1" stroke-width="3" stroke-linecap="round"/><circle cx="211" cy="44" r="6" fill="#F39389"/></svg>`,
+  product: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="151" y="17" width="118" height="208" rx="18" fill="#101D30" stroke="#8DBCE3" stroke-width="2"/><rect x="159" y="27" width="102" height="185" rx="11" fill="#F6FAFB"/><rect x="184" y="31" width="52" height="8" rx="4" fill="#17283D"/><text x="172" y="64" font-family="Arial" fill="#264563" font-size="17" font-weight="bold">FindIT.</text><rect x="171" y="74" width="78" height="17" rx="5" fill="#E7EEF6"/><circle cx="181" cy="82" r="4" stroke="#8393A6"/><path d="M184 85L189 89" stroke="#8393A6"/><rect x="171" y="100" width="78" height="42" rx="5" fill="#DFEDF8"/><path d="M199 111H222L227 119L216 135H195L191 119Z" fill="#95BAD6"/><circle cx="210" cy="119" r="5" fill="#ECF4FB"/><rect x="171" y="148" width="78" height="42" rx="5" fill="#F5E7DE"/><path d="M190 158H228V176H190Z" fill="#E4A98D"/><path d="M195 158V153H222V158" stroke="#E4A98D" stroke-width="3"/><circle cx="301" cy="78" r="31" fill="#F5A996"/><text x="286" y="84" fill="#673E3E" font-size="16" font-family="Arial" font-weight="bold">UX</text><path d="M289 121L266 131" stroke="#C3D9E8" stroke-width="2" stroke-dasharray="4 4"/><rect x="85" y="143" width="73" height="39" rx="8" fill="#DFECF7"/><text x="94" y="160" font-size="9" fill="#3B6488" font-family="Arial">REPORT</text><text x="94" y="171" font-size="9" fill="#3B6488" font-family="Arial">& SEARCH ↗</text></svg>`,
+  security: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="56" y="42" width="310" height="161" rx="10" fill="#0C1D27" stroke="#688896"/><rect x="56" y="42" width="310" height="27" rx="10" fill="#2D4858"/><rect x="56" y="60" width="310" height="9" fill="#2D4858"/><circle cx="73" cy="55" r="4" fill="#E78F80"/><circle cx="87" cy="55" r="4" fill="#EDC476"/><circle cx="101" cy="55" r="4" fill="#6DC8A5"/><g fill="#9AD4C1" font-size="10" font-family="monospace"><text x="76" y="92">$ snort -c snort.conf</text><text x="76" y="111">[+] engine: running</text><text x="76" y="130">[+] packets inspected</text><text x="76" y="149">[!] alert: rule matched</text></g><rect x="74" y="159" width="270" height="28" rx="4" fill="#2A4552"/><path d="M84 180L95 174L105 178L117 168L133 172L146 164L165 172L179 162L201 170L218 165L236 171L258 160L283 167L309 161L328 167" stroke="#FB957A" stroke-width="2.5" stroke-linecap="round"/><circle cx="328" cy="167" r="3" fill="#FB957A"/></svg>`,
+  iot: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><path d="M122 109L210 44L298 109" stroke="#A9D9D0" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><path d="M143 101V191H278V101" fill="#E9F7F2" stroke="#A9D9D0" stroke-width="3"/><rect x="192" y="136" width="40" height="55" rx="3" fill="#4C958E"/><rect x="156" y="120" width="24" height="25" rx="3" fill="#B7E0D5"/><rect x="244" y="120" width="24" height="25" rx="3" fill="#B7E0D5"/><path d="M210 84V72M195 77Q210 61 225 77M188 70Q210 47 232 70" stroke="#F2C9A5" stroke-width="3" stroke-linecap="round"/><circle cx="210" cy="95" r="9" fill="#EDAA89"/><circle cx="345" cy="93" r="27" fill="#B5EBDD"/><path d="M333 94L341 102L359 84" stroke="#357D74" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="66" y="120" width="78" height="50" rx="8" fill="#E2F5EF"/><g font-family="Arial" fill="#3B7770"><text x="77" y="140" font-size="10" font-weight="bold">SENSOR</text><text x="78" y="157" font-size="9">active ●</text></g><path d="M145 146L164 146M280 130L320 107" stroke="#A7CDBF" stroke-width="2" stroke-dasharray="5 4"/></svg>`,
+  network: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><g stroke="#A9B7EE" stroke-width="2.5"><path d="M210 68L115 125M210 68L305 125M115 125L84 182M115 125L147 182M305 125L275 182M305 125L337 182"/></g><rect x="169" y="40" width="81" height="57" rx="8" fill="#E0E6FF"/><text x="178" y="61" fill="#4459A4" font-family="Arial" font-size="10" font-weight="bold">CAMPUS</text><text x="179" y="77" fill="#4459A4" font-family="Arial" font-size="9">CORE</text><g fill="#D9E6F7" stroke="#758FC8" stroke-width="2"><rect x="80" y="108" width="70" height="36" rx="7"/><rect x="270" y="108" width="70" height="36" rx="7"/><rect x="57" y="172" width="54" height="32" rx="6"/><rect x="120" y="172" width="54" height="32" rx="6"/><rect x="249" y="172" width="54" height="32" rx="6"/><rect x="311" y="172" width="54" height="32" rx="6"/></g><g fill="#3F5B95" font-size="10" font-family="Arial" text-anchor="middle"><text x="115" y="130">SWITCH</text><text x="305" y="130">SWITCH</text><text x="84" y="191">LAB</text><text x="147" y="191">OFFICE</text><text x="276" y="191">LIB</text><text x="338" y="191">WIFI</text></g></svg>`,
+  research: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="111" y="38" width="198" height="169" rx="10" fill="#F3EBF2"/><rect x="127" y="58" width="165" height="32" rx="5" fill="#E6D8E5"/><text x="138" y="70" fill="#79577E" font-size="10" font-weight="bold" font-family="Arial">GEN AI RISK REVIEW</text><text x="138" y="82" fill="#9B819B" font-size="7" font-family="Arial">ASSESS · MITIGATE · REVIEW</text><g stroke="#E1D5E1"><path d="M127 109H292M127 136H292M127 164H292M127 192H292"/></g><g fill="#775A7C" font-size="9" font-family="Arial"><text x="129" y="101">Privacy</text><text x="129" y="129">Reliability</text><text x="129" y="156">Bias</text><text x="129" y="184">Security</text></g><rect x="220" y="95" width="66" height="11" rx="5" fill="#DA9C96"/><rect x="220" y="123" width="52" height="11" rx="5" fill="#DEB8A8"/><rect x="220" y="151" width="59" height="11" rx="5" fill="#C6A2C8"/><rect x="220" y="179" width="42" height="11" rx="5" fill="#A6BFD6"/><circle cx="318" cy="67" r="23" fill="#F0C0BB"/><path d="M318 56L331 80H305Z" stroke="#915F65" stroke-width="2.5"/><path d="M318 63V70M318 74V76" stroke="#915F65" stroke-width="2" stroke-linecap="round"/></svg>`
+};
+
+const grid = document.getElementById('project-grid');
+const dialog = document.getElementById('project-dialog');
+const dialogBody = document.getElementById('dialog-body');
+const filterButtons = Array.from(document.querySelectorAll('[data-filter]'));
+const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+
+function renderProjects(filter='all') {
+  const visible = projects.filter(p => filter === 'all' || p.groups.includes(filter));
+  grid.innerHTML = visible.map(p => `<article class="project-card" data-project="${p.id}">
+    <div class="project-cover cover-${p.cover}"><span class="cover-corner">${escapeHTML(p.coverLabel)}</span><div class="project-visual">${art[p.cover]}</div></div>
+    <div class="project-content"><div class="project-overline"><span>${escapeHTML(p.type)}</span><b>${escapeHTML(p.year)}</b></div><h3>${escapeHTML(p.title)}</h3><p>${escapeHTML(p.summary)}</p><div class="card-tags">${p.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div><button type="button" class="card-detail" data-open="${p.id}" aria-label="View details of ${escapeHTML(p.title)}">Explore project <span class="arrow" aria-hidden="true">↗</span></button></div>
+  </article>`).join('');
+  grid.querySelectorAll('[data-open]').forEach(btn => btn.addEventListener('click', () => openProject(btn.dataset.open)));
+}
+function openProject(id) {
+  const project = projects.find(item => item.id === id);
+  if(!project) return;
+  document.getElementById('dialog-type').textContent = `${project.type} / ${project.year}`;
+  dialogBody.innerHTML = `<h2 id="dialog-title">${escapeHTML(project.title)}</h2><p class="dialog-description">${escapeHTML(project.description)}</p>
+  <div class="dialog-block"><strong>The challenge</strong><p>${escapeHTML(project.challenge)}</p></div>
+  <div class="dialog-block"><strong>My contribution</strong><p>${escapeHTML(project.contribution)}</p></div>
+  <div class="dialog-block"><strong>Outcome / learning</strong><p>${escapeHTML(project.outcome)}</p></div>
+  <div class="dialog-tool-tags">${project.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div>
+  <p class="dialog-note">${escapeHTML(project.note)}</p>`;
+  dialog.showModal();
+  document.body.classList.add('dialog-open');
+}
+function closeProject(){dialog.close();document.body.classList.remove('dialog-open');}
+document.getElementById('dialog-close').addEventListener('click',closeProject);
+dialog.addEventListener('close',()=>document.body.classList.remove('dialog-open'));
+dialog.addEventListener('click',event => {if(event.target===dialog)closeProject();});
+filterButtons.forEach(button=>button.addEventListener('click',()=>{
+  filterButtons.forEach(item=>{const active=item===button;item.classList.toggle('is-active',active);item.setAttribute('aria-pressed',String(active));});
+  renderProjects(button.dataset.filter);
+}));
+
+const menuToggle=document.getElementById('menu-toggle');
+const nav=document.getElementById('site-nav');
+menuToggle.addEventListener('click',()=>{const opened=nav.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(opened));menuToggle.setAttribute('aria-label',opened?'Close navigation menu':'Open navigation menu');});
+nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuToggle.setAttribute('aria-expanded','false');}));
+
+document.getElementById('year').textContent=new Date().getFullYear();
+const progress=document.getElementById('reading-progress');
+function updateScroll(){const max=document.documentElement.scrollHeight-innerHeight; progress.style.width=(max>0?scrollY/max*100:0)+'%';}
+window.addEventListener('scroll',updateScroll,{passive:true});window.addEventListener('resize',updateScroll);updateScroll();
+const toast=document.getElementById('toast');let toastTimer;
+function showToast(s){toast.textContent=s;toast.classList.add('visible');clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove('visible'),2500);}
+document.getElementById('copy-email').addEventListener('click',async()=>{
+  const email='Khurana.lokshita19@gmail.com';
+  try{
+    if(navigator.clipboard && window.isSecureContext){await navigator.clipboard.writeText(email);}else{
+      const field=document.createElement('textarea');field.value=email;field.style.position='fixed';field.style.opacity='0';document.body.appendChild(field);field.focus();field.select();const ok=document.execCommand('copy');field.remove();if(!ok)throw Error('Cannot copy');
+    }
+    document.getElementById('copy-feedback').textContent='Copied!';showToast('Email address copied');setTimeout(()=>document.getElementById('copy-feedback').textContent='Copy address',2600);
+  }catch(_){showToast('Use the email link above to get in touch');}
+});
+renderProjects();
