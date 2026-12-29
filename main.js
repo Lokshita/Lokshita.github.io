@@ -51,7 +51,7 @@ const projects = [
     tags: ['Mobile app', 'UI/UX', 'Testing'],
     description: 'FindIT brings the campus lost-and-found process into an organized mobile experience, with item reporting, searchable listings, and status updates.',
     challenge: 'Reporting and recovering misplaced items can be fragmented and time-consuming in a campus environment.',
-    contribution: 'Worked with a student development team on application workflows, testing, and usability; helped deliver a functional prototype in a four-week development period.',
+    contribution: 'Developed the app authentication component and collaborated on workflows, testing, and usability with the student team; helped deliver a functional prototype within four weeks.',
     outcome: 'Produced a prototype that makes the process of reporting and locating items more structured and easier to navigate.',
     note: 'Collaborative student project with Aagman Batra and other team members. The site describes a prototype, not a production campus service.'
   },
@@ -110,8 +110,212 @@ const projects = [
     contribution: 'Researched AI threat scenarios, reviewed governance and security approaches such as NIST AI risk guidance and OWASP resources, and examined practical mitigation options.',
     outcome: 'Developed a structured understanding of responsible AI controls, privacy considerations, and the need for careful human oversight.',
     note: 'Academic research work; not a formal external security audit.'
-  }
+  },
+  {
+  "id": "leafscope",
+    "caseStudy": "projects/leafscope.html",
+  "title": "LeafScope — Plant Disease Detection",
+  "type": "Academic · Collaborative research",
+  "year": "2026",
+  "cover": "leafscope",
+  "coverLabel": "COMPUTER VISION / ML",
+  "groups": [
+    "ai-data",
+    "engineering"
+  ],
+  "summary": "Compared 12 image classifiers across 27 crop-condition classes; the selected compact model achieved 94.02% held-out macro-F1 in a controlled study.",
+  "tags": [
+    "Python",
+    "TensorFlow / Keras",
+    "scikit-learn",
+    "Gradio"
+  ],
+  "description": "A collaborative machine-learning study evaluating plant-disease classification accuracy, model efficiency, and reliability across multiple crops using a controlled PlantVillage image subset.",
+  "challenge": "Image classifiers can look accurate on clean datasets while failing on unfamiliar crops, degraded images, or resource-constrained deployments.",
+  "contribution": "Contributed to the team project comparing neural and classical machine-learning approaches, reviewing validation and test results, examining robustness and interpretation, and presenting a local Gradio inference prototype. The study covered 12 candidates and 27 classes.",
+  "outcome": "A validation-selected MobileNetV2 checkpoint reached 94.02% held-out macro-F1; the team also documented performance degradation under blur and noise. Results are limited to the controlled dataset, not field diagnosis.",
+  "note": "Collaborative academic research with Aagman Batra and team members. Numerical findings are team experiment results, not individual or real-world deployment outcomes."
+},
+  {
+  "id": "dvp-climate",
+    "caseStudy": "projects/dvp-climate.html",
+  "title": "Lower Don Valley Parkway Climate Resilience",
+  "type": "Academic · Collaborative engineering",
+  "year": "2026",
+  "cover": "climate",
+  "coverLabel": "GIS / RESILIENCE MODELING",
+  "groups": [
+    "engineering",
+    "ai-data"
+  ],
+  "summary": "Evaluated flood exposure and alternative supply routes through geospatial screening, traffic analysis, inventory simulations, and cost comparisons.",
+  "tags": [
+    "Python",
+    "GIS / HRDEM",
+    "Scenario modeling",
+    "Risk analysis"
+  ],
+  "description": "A team engineering study focused on the Lower Don Valley Parkway corridor and potential disruptions to essential deliveries in South Riverdale during a hypothetical prolonged flood closure.",
+  "challenge": "Flooding can interrupt a critical road corridor, potentially disrupting food and fuel supply; potential adaptation measures need technical and economic evaluation.",
+  "contribution": "Worked with the team on climate-adjusted flood-stage assumptions, terrain screening, traffic-based routing scenarios, 14-day supply modelling, and comparison of conceptual protection and reserve strategies.",
+  "outcome": "The simulation examined seven supply scenarios. A proposed routing scenario reached 98.1% of a modeled normal food-delivery visit proxy under the study assumptions, helping the team compare options and surface uncertainties.",
+  "note": "Collaborative Humber Polytechnic project involving Aagman Batra and other group members. Results are scenario estimates, not implemented public infrastructure or verified supply forecasts."
+},
+  {
+  "id": "road-deicing",
+    "caseStudy": "projects/road-deicing.html",
+  "title": "Road De-icing & Environmental Impacts",
+  "type": "Academic · Collaborative research",
+  "year": "2026",
+  "cover": "winter",
+  "coverLabel": "SUSTAINABLE SYSTEMS",
+  "groups": [
+    "engineering"
+  ],
+  "summary": "Researched how road salt supports winter travel safety while affecting water, soil, ecosystems, and longer-term infrastructure sustainability.",
+  "tags": [
+    "Research",
+    "Systems thinking",
+    "Sustainability"
+  ],
+  "description": "A collaborative literature-based assessment of sodium chloride road treatment, downstream environmental effects, and approaches to more responsible winter maintenance in Ontario.",
+  "challenge": "Road salt improves safety on icy roads, but chloride runoff and groundwater accumulation create long-term environmental and infrastructure trade-offs.",
+  "contribution": "Reviewed published Ontario case studies and evidence across Earth systems; synthesized safety-environment trade-offs and described a conceptual weather- and GPS-informed treatment decision-support approach.",
+  "outcome": "Produced research-based recommendations for controlled salt application, brine timing, and better protection of sensitive water resources.",
+  "note": "Collaborative academic literature review. The proposed decision-support system was conceptual; no physical road treatment or software deployment occurred."
+},
+  {
+  "id": "idps-research",
+  "title": "Intrusion Detection & Prevention — Research Review",
+  "type": "Academic · Cybersecurity research",
+  "year": "2025",
+  "cover": "security",
+  "coverLabel": "NETWORK DEFENSE / RESEARCH",
+  "groups": [
+    "engineering"
+  ],
+  "summary": "Compared signature-based and anomaly-based security monitoring approaches, including opportunities and limitations of machine learning.",
+  "tags": [
+    "IDS / IPS",
+    "Network security",
+    "Research"
+  ],
+  "description": "A literature-based examination of intrusion detection and prevention system architecture, scalability, traffic analysis and security risks.",
+  "challenge": "Different detection approaches make trade-offs between false alerts, detection coverage, operational overhead and adaptability.",
+  "contribution": "Compared common IDPS architectures and reviewed research into anomaly detection, machine learning, distributed traffic monitoring, and privacy concerns.",
+  "outcome": "Strengthened the technical basis for choosing and evaluating network-security monitoring approaches.",
+  "note": "Academic research and literature review; not a production network deployment."
+},
+  {
+  "id": "ai-tictactoe",
+  "title": "AI-Powered Tic-Tac-Toe",
+  "type": "Academic · Programming",
+  "year": "2024",
+  "cover": "tictactoe",
+  "coverLabel": "GAME AI / PYTHON",
+  "groups": [
+    "ai-data",
+    "engineering"
+  ],
+  "summary": "Developed a Python game with computer-controlled opponents and multiple difficulty levels to explore algorithmic decision-making.",
+  "tags": [
+    "Python",
+    "Game logic",
+    "AI fundamentals"
+  ],
+  "description": "An academic programming project using simple game-state evaluation and different opponent behaviors to explore decision-making in a constrained environment.",
+  "challenge": "Design opponent behavior that responds to legal moves and offers varied difficulty without making the game rules unpredictable.",
+  "contribution": "Worked on Python game logic, the turn-taking workflow and AI opponent behaviors for different play settings.",
+  "outcome": "Produced an interactive game demonstrating algorithmic problem-solving and basic artificial-intelligence principles.",
+  "note": "Academic project; this is game AI, not a large language model."
+},
+  {
+  "id": "maze-robot",
+  "title": "4WD Robot Car — Maze Navigation",
+  "type": "Academic · Embedded systems",
+  "year": "Course project",
+  "cover": "robot",
+  "coverLabel": "ROBOTICS / EMBEDDED",
+  "groups": [
+    "engineering"
+  ],
+  "summary": "Integrated an Arduino-controlled 4WD vehicle, sensors, and control logic to investigate navigation through a maze.",
+  "tags": [
+    "Arduino",
+    "C",
+    "Sensors",
+    "SolidWorks"
+  ],
+  "description": "A collaborative embedded-systems project combining physical assembly, sensor readings and program-controlled motion in a maze-navigation task.",
+  "challenge": "A moving robot must react to limited sensor readings and maintain useful control under physical constraints.",
+  "contribution": "Applied embedded programming, sensor integration and engineering design concepts during build and navigation exercises.",
+  "outcome": "Gained practical experience linking hardware, software and mechanical design for autonomous navigation experiments.",
+  "note": "Academic prototype and laboratory project; not a commercially deployed robot."
+},
+  {
+  "id": "sensehat",
+  "title": "Raspberry Pi & Sense HAT Sensor Visualization",
+  "type": "Academic · IoT lab",
+  "year": "Course project",
+  "cover": "iot",
+  "coverLabel": "IOT / SENSOR DATA",
+  "groups": [
+    "engineering",
+    "ai-data"
+  ],
+  "summary": "Used Python and Raspberry Pi Sense HAT to read sensors and visualize data on the onboard LED matrix.",
+  "tags": [
+    "Raspberry Pi",
+    "Python",
+    "Sense HAT"
+  ],
+  "description": "An embedded-computing exercise capturing sensor inputs and representing their outputs through the Sense HAT display and remote access tools.",
+  "challenge": "Raw sensor readings need to be interpreted and visualized in a readable way on a constrained device.",
+  "contribution": "Explored sensor-data acquisition, Python-driven LED outputs and remote access during the IoT laboratory work.",
+  "outcome": "Demonstrated basic real-time sensor visualization and built familiarity with connected-device workflows.",
+  "note": "Academic lab exercise. Separate from the IoT Home Security prototype already featured."
+},
+  {
+  "id": "marble-run",
+  "title": "Marble Run — Mechanical Design",
+  "type": "Academic · Engineering design",
+  "year": "Course project",
+  "cover": "marble",
+  "coverLabel": "PHYSICAL DESIGN / CAD",
+  "groups": [
+    "engineering"
+  ],
+  "summary": "Designed a marble path and lifting mechanism to apply mechanical design, motion, energy, and iterative prototyping fundamentals.",
+  "tags": [
+    "SolidWorks",
+    "CAD",
+    "Physics"
+  ],
+  "description": "An introductory engineering project using a physical marble-run design to explore motion, mechanical constraints and design iterations.",
+  "challenge": "Guide a moving marble through a reliable path while balancing geometry, elevation and physical constraints.",
+  "contribution": "Applied CAD and engineering-design principles to the course design and mechanical mechanism.",
+  "outcome": "Built foundational experience in conceptual design, physical systems and iterative problem-solving.",
+  "note": "Introductory academic engineering project."
+},
+  {
+    id: 'fpga',
+    title: 'FPGA Microprocessor Programming',
+    type: 'Academic · Digital systems', year: '2023',
+    cover: 'network', coverLabel: 'HARDWARE / COMPUTING',
+    groups: ['engineering'],
+    summary: 'Programmed a microprocessor on an FPGA board using hardware-description languages and Xilinx Vivado.',
+    tags: ['FPGA', 'Vivado', 'VHDL / Verilog'],
+    description: 'An academic microprocessor-design exercise exploring the connection between hardware architecture, logic design and software-oriented thinking.',
+    challenge: 'Translate a processor concept into digital logic that can be programmed and examined on an FPGA development board.',
+    contribution: 'Used Vivado and VHDL / Verilog to design and program a microprocessor architecture as part of an engineering course project.',
+    outcome: 'Developed hands-on understanding of digital logic, embedded systems, and hardware-software integration.',
+    note: 'Academic engineering exercise, as described on my LinkedIn profile.'
+  },
 ];
+
+// Feature professional work and strongest collaborative case studies first.
+const projectPriority = ["financial-dashboard", "change-calendar", "leafscope", "dvp-climate", "emergency-ai", "findit", "snort", "road-deicing", "campus-network", "iot-security", "genai-risk", "idps-research", "ai-tictactoe", "maze-robot", "sensehat", "fpga", "marble-run"];
+projects.sort((a, b) => projectPriority.indexOf(a.id) - projectPriority.indexOf(b.id));
 
 const art = {
   data: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="48" y="30" width="326" height="188" rx="11" fill="#F5F8F7" stroke="#D9E5E3"/><rect x="48" y="30" width="326" height="31" rx="11" fill="#E4ECEB"/><rect x="48" y="50" width="326" height="11" fill="#E4ECEB"/><circle cx="64" cy="46" r="4" fill="#F47F70"/><circle cx="78" cy="46" r="4" fill="#EFB35E"/><circle cx="92" cy="46" r="4" fill="#47B6A1"/><rect x="65" y="78" width="76" height="48" rx="5" fill="#E3EBF6"/><path d="M75 108L91 94L105 101L129 84" stroke="#617FE6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text x="76" y="91" fill="#657C94" font-family="Arial" font-size="7">FORECAST</text><rect x="152" y="78" width="84" height="48" rx="5" fill="#E7F4EE"/><path d="M163 109L175 99L189 105L203 91L223 85" stroke="#3DB79D" stroke-width="3" stroke-linecap="round"/><text x="162" y="91" fill="#5D837A" font-family="Arial" font-size="7">ACTUALS</text><rect x="247" y="78" width="110" height="48" rx="5" fill="#FFF0EA"/><text x="263" y="94" fill="#A9786C" font-family="Arial" font-size="8">COST VARIANCE</text><text x="261" y="115" fill="#D36F56" font-family="Arial" font-size="15" font-weight="bold">↗</text><path d="M70 183L70 143M70 183H345" stroke="#C3D5D6"/><rect x="90" y="160" width="24" height="23" rx="3" fill="#A3BDF8"/><rect x="121" y="149" width="24" height="34" rx="3" fill="#5575D9"/><rect x="166" y="142" width="24" height="41" rx="3" fill="#A3BDF8"/><rect x="197" y="158" width="24" height="25" rx="3" fill="#5575D9"/><rect x="242" y="151" width="24" height="32" rx="3" fill="#A3BDF8"/><rect x="273" y="133" width="24" height="50" rx="3" fill="#5575D9"/><path d="M90 153L151 140L201 144L251 119L303 128L340 107" stroke="#F27F68" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="251" cy="119" r="4" fill="#F27F68"/><rect x="301" y="147" width="56" height="46" rx="5" fill="#E9EEEF" fill-opacity=".65"/></svg>`,
@@ -124,10 +328,22 @@ const art = {
   research: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="111" y="38" width="198" height="169" rx="10" fill="#F3EBF2"/><rect x="127" y="58" width="165" height="32" rx="5" fill="#E6D8E5"/><text x="138" y="70" fill="#79577E" font-size="10" font-weight="bold" font-family="Arial">GEN AI RISK REVIEW</text><text x="138" y="82" fill="#9B819B" font-size="7" font-family="Arial">ASSESS · MITIGATE · REVIEW</text><g stroke="#E1D5E1"><path d="M127 109H292M127 136H292M127 164H292M127 192H292"/></g><g fill="#775A7C" font-size="9" font-family="Arial"><text x="129" y="101">Privacy</text><text x="129" y="129">Reliability</text><text x="129" y="156">Bias</text><text x="129" y="184">Security</text></g><rect x="220" y="95" width="66" height="11" rx="5" fill="#DA9C96"/><rect x="220" y="123" width="52" height="11" rx="5" fill="#DEB8A8"/><rect x="220" y="151" width="59" height="11" rx="5" fill="#C6A2C8"/><rect x="220" y="179" width="42" height="11" rx="5" fill="#A6BFD6"/><circle cx="318" cy="67" r="23" fill="#F0C0BB"/><path d="M318 56L331 80H305Z" stroke="#915F65" stroke-width="2.5"/><path d="M318 63V70M318 74V76" stroke="#915F65" stroke-width="2" stroke-linecap="round"/></svg>`
 };
 
+
+Object.assign(art, {
+  leafscope: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="48" y="23" width="324" height="193" rx="13" fill="#ECF6ED" stroke="#A9D7B7"/><rect x="65" y="38" width="120" height="164" rx="10" fill="#D2EDDC"/><path d="M126 174C66 122 83 72 149 53C197 100 169 150 126 174Z" fill="#58AB7D"/><path d="M126 174C138 124 149 103 150 66M130 133L104 105M139 110L164 91" stroke="#E5FFE8" stroke-width="4" stroke-linecap="round"/><rect x="203" y="50" width="148" height="28" rx="7" fill="#D5E8DD"/><rect x="211" y="59" width="102" height="8" rx="4" fill="#82BFA1"/><rect x="203" y="91" width="148" height="21" rx="5" fill="#D9EADC"/><rect x="203" y="123" width="148" height="21" rx="5" fill="#D9EADC"/><rect x="203" y="155" width="148" height="21" rx="5" fill="#D9EADC"/><rect x="203" y="91" width="135" height="21" rx="5" fill="#67BB90"/><rect x="203" y="123" width="113" height="21" rx="5" fill="#83CCAA"/><rect x="203" y="155" width="88" height="21" rx="5" fill="#AADAC0"/><text x="209" y="105" font-family="Arial" font-size="10" fill="#255D45">MACRO F1 94.02%</text></svg>`,
+  climate: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="28" y="24" width="364" height="196" rx="14" fill="#E6F0FA" stroke="#B4D1E6"/><path d="M48 161C119 100 163 182 225 112S335 115 377 75" stroke="#5F8DBE" stroke-width="28" opacity=".30"/><path d="M48 161C119 100 163 182 225 112S335 115 377 75" stroke="#3F83BC" stroke-width="8" stroke-dasharray="3 6"/><path d="M36 83L97 61L156 76L216 41L278 56L375 37" stroke="#8BA68C" stroke-width="5"/><path d="M44 202L104 170L162 192L229 158L301 175L380 135" stroke="#8BA68C" stroke-width="5"/><path d="M62 112L113 141L163 113L222 146L279 110L357 128" stroke="#E3B66C" stroke-width="4" stroke-dasharray="9 6"/><circle cx="225" cy="112" r="13" fill="#FFF" stroke="#3F83BC" stroke-width="4"/><path d="M218 112L223 118L234 105" stroke="#3F83BC" stroke-width="3"/><rect x="253" y="172" width="120" height="33" rx="8" fill="#F7FAFE"/><text x="263" y="193" fill="#39729A" font-family="Arial" font-weight="bold" font-size="11">RESILIENCE MODEL</text></svg>`,
+  winter: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="41" y="34" width="338" height="175" rx="12" fill="#E8F4F8"/><path d="M40 191L120 99L198 191L280 99L380 191" stroke="#B3D9DF" stroke-width="15"/><path d="M38 186L382 186" stroke="#526A83" stroke-width="19"/><path d="M38 186L382 186" stroke="#F3EAD7" stroke-width="2" stroke-dasharray="18 13"/><g stroke="#6BA3CB" stroke-width="4" stroke-linecap="round"><path d="M107 52V103M83 65L131 90M83 90L131 65M293 50V108M268 64L318 93M268 93L318 64"/></g><g fill="#67B3CA"><circle cx="151" cy="145" r="6"/><circle cx="197" cy="132" r="6"/><circle cx="243" cy="150" r="6"/></g><text x="145" y="61" fill="#355C76" font-family="Arial" font-size="10">SALT · WATER · LAND</text></svg>`,
+  tictactoe: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="93" y="20" width="234" height="200" rx="14" fill="#EDF0FC"/><g stroke="#9CABDF" stroke-width="5"><path d="M171 36V207M249 36V207M108 90H312M108 149H312"/></g><g stroke="#5677B5" stroke-width="7" stroke-linecap="round"><path d="M124 48L153 76M153 48L124 76M205 107L233 135M233 107L205 135M273 163L302 194M302 163L273 194"/></g><g stroke="#DE9F75" stroke-width="7"><circle cx="209" cy="61" r="16"/><circle cx="286" cy="118" r="16"/><circle cx="136" cy="180" r="16"/></g></svg>`,
+  robot: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="50" y="25" width="320" height="190" rx="12" fill="#EEF2F8"/><path d="M78 176V65H150V112H219V54H344V182" stroke="#C5D1E0" stroke-width="18" stroke-linecap="round"/><rect x="150" y="128" width="117" height="48" rx="12" fill="#55749B"/><rect x="167" y="110" width="82" height="31" rx="9" fill="#84B5C0"/><circle cx="179" cy="182" r="18" fill="#253C56"/><circle cx="237" cy="182" r="18" fill="#253C56"/><circle cx="179" cy="182" r="7" fill="#BBCAD9"/><circle cx="237" cy="182" r="7" fill="#BBCAD9"/><path d="M267 150L301 142" stroke="#5AB49B" stroke-width="5" stroke-linecap="round"/><path d="M274 162L314 162" stroke="#5AB49B" stroke-width="4" stroke-linecap="round"/></svg>`,
+  marble: `<svg viewBox="0 0 420 240" fill="none" aria-hidden="true"><rect x="36" y="23" width="348" height="194" rx="12" fill="#F3EFF9"/><path d="M75 78H320L90 119H340L97 164H336" stroke="#8B7CAC" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M75 78H320L90 119H340L97 164H336" stroke="#E7C5A2" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="224" cy="119" r="11" fill="#DF967B"/><circle cx="224" cy="119" r="4" fill="#FFE6D8"/><path d="M97 164V199M336 164V199" stroke="#8B7CAC" stroke-width="7" stroke-linecap="round"/></svg>`
+});
+
 const grid = document.getElementById('project-grid');
 const dialog = document.getElementById('project-dialog');
 const dialogBody = document.getElementById('dialog-body');
 const filterButtons = Array.from(document.querySelectorAll('[data-filter]'));
+const allCount = document.querySelector('.filter-chip[data-filter="all"] span');
+if(allCount) allCount.textContent = String(projects.length).padStart(2,'0');
 const escapeHTML = value => String(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
 
 function renderProjects(filter='all') {
@@ -147,6 +363,7 @@ function openProject(id) {
   <div class="dialog-block"><strong>My contribution</strong><p>${escapeHTML(project.contribution)}</p></div>
   <div class="dialog-block"><strong>Outcome / learning</strong><p>${escapeHTML(project.outcome)}</p></div>
   <div class="dialog-tool-tags">${project.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div>
+  ${project.caseStudy ? `<p class="dialog-case-link"><a href="${escapeHTML(project.caseStudy)}">Read full technical case study ↗</a></p>` : ''}
   <p class="dialog-note">${escapeHTML(project.note)}</p>`;
   dialog.showModal();
   document.body.classList.add('dialog-open');
