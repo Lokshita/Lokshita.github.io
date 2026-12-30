@@ -29,6 +29,7 @@ const projects = [
   },
   {
     id: 'emergency-ai',
+    resources: [{label: 'Read requirements report', href: 'documents/911-capstone-customer-needs-report.pdf', type: 'Project report'}],
     title: 'AI-Powered 911 & Intelligent Building Simulator',
     type: 'Academic · In development', year: '2026–2027',
     cover: 'ai', coverLabel: 'CAPSTONE / CONVERSATIONAL AI',
@@ -43,6 +44,7 @@ const projects = [
   },
   {
     id: 'findit',
+    resources: [{label: 'View team presentation', href: 'documents/findit-team-presentation.pdf', type: 'Project presentation'}],
     title: 'FindIT — Campus Lost & Found App',
     type: 'Academic · Team project', year: '2025',
     cover: 'product', coverLabel: 'MOBILE PRODUCT / UX',
@@ -113,6 +115,7 @@ const projects = [
   },
   {
   "id": "leafscope",
+    "resources": [{"label": "View original team presentation", "href": "documents/leafscope-research-presentation.pdf", "type": "Team research presentation · 21 slides"}],
     "caseStudy": "projects/leafscope.html",
   "title": "LeafScope — Plant Disease Detection",
   "type": "Academic · Collaborative research",
@@ -163,6 +166,7 @@ const projects = [
 },
   {
   "id": "road-deicing",
+    "resources": [{"label": "View original team presentation", "href": "documents/road-deicing-presentation.pdf", "type": "Course presentation · 8 slides"}],
     "caseStudy": "projects/road-deicing.html",
   "title": "Road De-icing & Environmental Impacts",
   "type": "Academic · Collaborative research",
@@ -350,7 +354,7 @@ function renderProjects(filter='all') {
   const visible = projects.filter(p => filter === 'all' || p.groups.includes(filter));
   grid.innerHTML = visible.map(p => `<article class="project-card" data-project="${p.id}">
     <div class="project-cover cover-${p.cover}"><span class="cover-corner">${escapeHTML(p.coverLabel)}</span><div class="project-visual">${art[p.cover]}</div></div>
-    <div class="project-content"><div class="project-overline"><span>${escapeHTML(p.type)}</span><b>${escapeHTML(p.year)}</b></div><h3>${escapeHTML(p.title)}</h3><p>${escapeHTML(p.summary)}</p><div class="card-tags">${p.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div><button type="button" class="card-detail" data-open="${p.id}" aria-label="View details of ${escapeHTML(p.title)}">Explore project <span class="arrow" aria-hidden="true">↗</span></button></div>
+    <div class="project-content"><div class="project-overline"><span>${escapeHTML(p.type)}</span><b>${escapeHTML(p.year)}</b></div><h3>${escapeHTML(p.title)}</h3><p>${escapeHTML(p.summary)}</p><div class="card-tags">${p.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div>${p.resources?.length ? `<a class="project-file-link" href="${escapeHTML(p.resources[0].href)}" target="_blank" rel="noopener noreferrer" aria-label="${escapeHTML(p.resources[0].label)} for ${escapeHTML(p.title)}">▧ &nbsp;${escapeHTML(p.resources[0].label)} <span aria-hidden="true">↗</span></a>` : ''}<button type="button" class="card-detail" data-open="${p.id}" aria-label="View details of ${escapeHTML(p.title)}">Explore project <span class="arrow" aria-hidden="true">↗</span></button></div>
   </article>`).join('');
   grid.querySelectorAll('[data-open]').forEach(btn => btn.addEventListener('click', () => openProject(btn.dataset.open)));
 }
@@ -363,6 +367,7 @@ function openProject(id) {
   <div class="dialog-block"><strong>My contribution</strong><p>${escapeHTML(project.contribution)}</p></div>
   <div class="dialog-block"><strong>Outcome / learning</strong><p>${escapeHTML(project.outcome)}</p></div>
   <div class="dialog-tool-tags">${project.tags.map(t=>`<span>${escapeHTML(t)}</span>`).join('')}</div>
+  ${project.resources?.length ? `<div class="dialog-resources"><strong>Project documents</strong><div class="dialog-resource-links">${project.resources.map(resource=>`<a href="${escapeHTML(resource.href)}" target="_blank" rel="noopener noreferrer"><span class="resource-kind">${escapeHTML(resource.type)}</span><span>${escapeHTML(resource.label)} ↗</span></a>`).join('')}</div></div>` : ''}
   ${project.caseStudy ? `<p class="dialog-case-link"><a href="${escapeHTML(project.caseStudy)}">Read full technical case study ↗</a></p>` : ''}
   <p class="dialog-note">${escapeHTML(project.note)}</p>`;
   dialog.showModal();
